@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0458-poor-pigs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0458-poor-pigs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
+| [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
 ## Brainteaser
 |  |
 | ------- |
@@ -495,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0384-shuffle-an-array](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0398-random-pick-index) |
+| [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
 ## Recursion
 |  |
 | ------- |
@@ -639,4 +641,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
+## Rejection Sampling
+|  |
+| ------- |
+| [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
+## Probability and Statistics
+|  |
+| ------- |
+| [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
 <!---LeetCode Topics End-->

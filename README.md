@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0434-number-of-segments-in-a-string) |
 | [0449-serialize-and-deserialize-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0449-serialize-and-deserialize-bst) |
 | [0451-sort-characters-by-frequency](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0451-sort-characters-by-frequency) |
+| [0459-repeated-substring-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0459-repeated-substring-pattern) |
 ## Backtracking
 |  |
 | ------- |
@@ -608,4 +609,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0458-poor-pigs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0458-poor-pigs) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->

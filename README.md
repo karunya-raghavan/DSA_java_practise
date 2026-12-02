@@ -345,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0328-odd-even-linked-list) |
 | [0355-design-twitter](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0355-design-twitter) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0432-all-oone-data-structure](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0432-all-oone-data-structure) |
 | [0460-lfu-cache](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0460-lfu-cache) |
 ## Tree
 |  |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0424-longest-repeating-character-replacement) |
+| [0432-all-oone-data-structure](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0432-all-oone-data-structure) |
 | [0433-minimum-genetic-mutation](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0433-minimum-genetic-mutation) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0447-number-of-boomerangs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0447-number-of-boomerangs) |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0384-shuffle-an-array](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0384-shuffle-an-array) |
+| [0432-all-oone-data-structure](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0432-all-oone-data-structure) |
 | [0449-serialize-and-deserialize-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0449-serialize-and-deserialize-bst) |
 | [0460-lfu-cache](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0460-lfu-cache) |
 ## Queue
@@ -578,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0432-all-oone-data-structure](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0432-all-oone-data-structure) |
 | [0460-lfu-cache](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0460-lfu-cache) |
 ## Bidirectional Search
 |  |

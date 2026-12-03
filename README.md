@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0485-max-consecutive-ones) |
+| [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0357-count-numbers-with-unique-digits) |
 | [0401-binary-watch](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0401-binary-watch) |
 | [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
+| [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 | [0476-number-complement](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0476-number-complement) |
+| [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -465,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0460-lfu-cache) |
+| [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
 ## Trie
 |  |
 | ------- |

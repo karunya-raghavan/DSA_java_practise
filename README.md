@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
+| [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0436-find-right-interval](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0456-132-pattern) |
+| [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 ## Interactive
 |  |
 | ------- |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0457-circular-array-loop) |
+| [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
+| [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 ## Quickselect
 |  |
 | ------- |

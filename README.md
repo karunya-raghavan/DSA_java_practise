@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0458-poor-pigs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0458-poor-pigs) |
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 ## String
 |  |
 | ------- |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0306-additive-number](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0306-additive-number) |
 | [0357-count-numbers-with-unique-digits](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0357-count-numbers-with-unique-digits) |
 | [0401-binary-watch](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0401-binary-watch) |
+| [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -214,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0461-hamming-distance](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0461-hamming-distance) |
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
+| [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -647,6 +651,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
+| [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 ## Rejection Sampling
 |  |
 | ------- |

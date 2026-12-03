@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
+| [0485-max-consecutive-ones](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0485-max-consecutive-ones) |
 ## Dynamic Programming
 |  |
 | ------- |

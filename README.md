@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0458-poor-pigs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0458-poor-pigs) |
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
+| [0466-count-the-repetitions](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0466-count-the-repetitions) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0449-serialize-and-deserialize-bst) |
 | [0451-sort-characters-by-frequency](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0459-repeated-substring-pattern) |
+| [0466-count-the-repetitions](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0466-count-the-repetitions) |
 | [0468-validate-ip-address](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0457-circular-array-loop) |
+| [0466-count-the-repetitions](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0466-count-the-repetitions) |
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 ## Bit Manipulation
 |  |

@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0468-validate-ip-address](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
+| [0482-license-key-formatting](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0482-license-key-formatting) |
 ## Backtracking
 |  |
 | ------- |

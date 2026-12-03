@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 ## String
 |  |
 | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0459-repeated-substring-pattern) |
 | [0468-validate-ip-address](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
+| [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 ## Backtracking
 |  |
 | ------- |
@@ -338,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -601,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 ## Sliding Window
 |  |
 | ------- |

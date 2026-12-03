@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
+| [0483-smallest-good-base](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0483-smallest-good-base) |
 ## Interactive
 |  |
 | ------- |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0478-generate-random-point-in-a-circle) |
 | [0479-largest-palindrome-product](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0479-largest-palindrome-product) |
+| [0483-smallest-good-base](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0483-smallest-good-base) |
 ## Brainteaser
 |  |
 | ------- |

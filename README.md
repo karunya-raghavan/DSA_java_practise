@@ -342,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0464-can-i-win) |
 | [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0478-generate-random-point-in-a-circle) |
+| [0479-largest-palindrome-product](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0479-largest-palindrome-product) |
 ## Brainteaser
 |  |
 | ------- |
@@ -679,4 +680,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
+## Enumeration
+|  |
+| ------- |
+| [0479-largest-palindrome-product](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0479-largest-palindrome-product) |
 <!---LeetCode Topics End-->

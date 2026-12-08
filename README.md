@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0494-target-sum) |
 | [0495-teemo-attacking](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0495-teemo-attacking) |
+| [0496-next-greater-element-i](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0496-next-greater-element-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0388-longest-absolute-file-path](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0388-longest-absolute-file-path) |
 | [0402-remove-k-digits](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0496-next-greater-element-i) |
 ## Greedy
 |  |
 | ------- |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0496-next-greater-element-i) |
 ## Math
 |  |
 | ------- |
@@ -487,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0457-circular-array-loop](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0460-lfu-cache) |
 | [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
+| [0496-next-greater-element-i](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0496-next-greater-element-i) |
 ## Trie
 |  |
 | ------- |

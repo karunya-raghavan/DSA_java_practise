@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0498-diagonal-traverse](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0498-diagonal-traverse) |
 | [0500-keyboard-row](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0500-keyboard-row) |
+| [2256-minimum-average-difference](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/2256-minimum-average-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -548,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0410-split-array-largest-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0410-split-array-largest-sum) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+| [2256-minimum-average-difference](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/2256-minimum-average-difference) |
 ## Euler's Totient Function
 |  |
 | ------- |

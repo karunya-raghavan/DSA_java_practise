@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0429-n-ary-tree-level-order-traversal](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0449-serialize-and-deserialize-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0450-delete-node-in-a-bst) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -444,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0404-sum-of-left-leaves) |
 | [0449-serialize-and-deserialize-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0450-delete-node-in-a-bst) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Memoization
 |  |
 | ------- |
@@ -690,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0099-recover-binary-search-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0450-delete-node-in-a-bst) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Bucket Sort
 |  |
 | ------- |

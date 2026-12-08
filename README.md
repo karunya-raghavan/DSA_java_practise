@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0496-next-greater-element-i) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0498-diagonal-traverse](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0498-diagonal-traverse) |
+| [0500-keyboard-row](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0500-keyboard-row) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0474-ones-and-zeroes) |
 | [0482-license-key-formatting](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0482-license-key-formatting) |
+| [0500-keyboard-row](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0500-keyboard-row) |
 ## Backtracking
 |  |
 | ------- |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0460-lfu-cache](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0460-lfu-cache) |
 | [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
 | [0496-next-greater-element-i](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0500-keyboard-row) |
 ## Trie
 |  |
 | ------- |

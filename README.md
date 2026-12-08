@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0485-max-consecutive-ones) |
 | [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 | [0483-smallest-good-base](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0483-smallest-good-base) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Interactive
 |  |
 | ------- |
@@ -256,23 +258,27 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0372-super-pow](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0372-super-pow) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0427-construct-quad-tree](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0427-construct-quad-tree) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0327-count-of-range-sum) |
 | [0406-queue-reconstruction-by-height](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0406-queue-reconstruction-by-height) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Segment Tree
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0327-count-of-range-sum) |
 | [0406-queue-reconstruction-by-height](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0406-queue-reconstruction-by-height) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Merge Sort
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0327-count-of-range-sum) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
 | ------- |
@@ -281,11 +287,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0352-data-stream-as-disjoint-intervals](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0456-132-pattern) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Treap
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0327-count-of-range-sum) |
+| [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 ## Stack
 |  |
 | ------- |

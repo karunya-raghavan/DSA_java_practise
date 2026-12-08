@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0494-target-sum) |
 | [0495-teemo-attacking](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0496-next-greater-element-i) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
 | [0483-smallest-good-base](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0483-smallest-good-base) |
 | [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Interactive
 |  |
 | ------- |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Treap
 |  |
 | ------- |
@@ -369,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0479-largest-palindrome-product](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0479-largest-palindrome-product) |
 | [0483-smallest-good-base](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0483-smallest-good-base) |
 | [0492-construct-the-rectangle](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0492-construct-the-rectangle) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Brainteaser
 |  |
 | ------- |
@@ -538,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0410-split-array-largest-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0410-split-array-largest-sum) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Euler's Totient Function
 |  |
 | ------- |
@@ -555,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0398-random-pick-index](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0398-random-pick-index) |
 | [0470-implement-rand10-using-rand7](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0478-generate-random-point-in-a-circle) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Recursion
 |  |
 | ------- |
@@ -599,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0398-random-pick-index) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Union-Find
 |  |
 | ------- |

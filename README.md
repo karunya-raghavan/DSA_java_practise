@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0498-diagonal-traverse](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0498-diagonal-traverse) |
 | [0500-keyboard-row](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0500-keyboard-row) |
+| [0502-ipo](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0502-ipo) |
 | [2256-minimum-average-difference](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/2256-minimum-average-difference) |
 ## Dynamic Programming
 |  |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0455-assign-cookies) |
+| [0502-ipo](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0502-ipo) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -412,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0472-concatenated-words) |
 | [0475-heaters](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0475-heaters) |
+| [0502-ipo](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0502-ipo) |
 ## Quickselect
 |  |
 | ------- |
@@ -584,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0407-trapping-rain-water-ii](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0451-sort-characters-by-frequency) |
+| [0502-ipo](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0502-ipo) |
 ## Eulerian Circuit
 |  |
 | ------- |

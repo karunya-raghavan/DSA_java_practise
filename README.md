@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0491-non-decreasing-subsequences) |
 | [0493-reverse-pairs](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0494-target-sum) |
+| [0495-teemo-attacking](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0495-teemo-attacking) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -640,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0415-add-strings) |
+| [0495-teemo-attacking](https://github.com/karunya-raghavan/DSA_java_practise/tree/master/0495-teemo-attacking) |
 ## 0-1 Knapsack
 |  |
 | ------- |
